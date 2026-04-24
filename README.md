@@ -32,19 +32,20 @@ graph TD
     end
     
     E -->|JSON Response| C
+```
 
 ## 📂 Project Structure
 
-lenskart-concierge/
-├── backend/
-│   ├── lambda_function.py      # Main serverless execution logic
-│   ├── requirements.txt        # Python dependencies
-│   └── .env.example            # Environment variable template
-├── cms/
-│   └── cms_dashboard.py        # Streamlit control center
-├── ios/
-│   └── LenskartConciergeClip/  # Native SwiftUI App Clip source code
-└── README.md
+* **`lenskart-concierge/`**
+  * **`backend/`**
+    * `lambda_function.py` — *Main serverless execution logic*
+    * `requirements.txt` — *Python dependencies*
+    * `.env.example` — *Environment variable template*
+  * **`cms/`**
+    * `cms_dashboard.py` — *Streamlit control center*
+  * **`ios/`**
+    * `LenskartConciergeClip/` — *Native SwiftUI App Clip source code*
+  * `README.md`
 
 ## 🚀 Setup Instructions (Local Run)
 
