@@ -1,0 +1,15 @@
+# Environments
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# Xcode / iOS
+xcuserdata/
+*.xcworkspace/
+DerivedData/
+
+# Python
+__pycache__/
+*.pyc
